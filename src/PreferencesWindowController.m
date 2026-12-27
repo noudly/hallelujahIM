@@ -352,6 +352,9 @@ static const CGFloat kMaxTableHeight = 160;
         @"graphite" : @"Graphite 石墨",
         @"tangerine" : @"Tangerine 橘色",
         @"classic" : @"Classic 暗色",
+        @"paper" : @"Paper 暖纸",
+        @"aubergine" : @"Aubergine 暗紫",
+        @"midnight" : @"Midnight 午夜蓝",
     };
     return names[skinID] ?: skinID;
 }
